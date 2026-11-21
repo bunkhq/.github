@@ -1,34 +1,69 @@
+<div align="center">
+
 # BUNK
 
-Lightweight clients and utilities. That's it.
+**Lightweight clients and utilities. That's it.**
 
-Small apps that do one job and stay out of the way: less memory, smaller downloads and no extra accounts.
+Small apps that do one job and stay out of the way.<br>
+Less memory, smaller downloads, no extra accounts.
 
-## Projects
+</div>
+
+<br>
 
 <table>
   <tr>
-    <td width="88" align="center" valign="top">
-      <a href="https://github.com/bunkhq/burrdisk"><img src="https://github.com/bunkhq/burrdisk/raw/main/assets/icon/macos-256.png" width="64" height="64" alt="Burrdisk icon"></a>
+    <td width="96" align="center" valign="middle">
+      <a href="https://github.com/bunkhq/burrdisk"><img src="https://github.com/bunkhq/burrdisk/raw/main/assets/icon/macos-256.png" width="64" height="64" alt="Burrdisk"></a>
     </td>
-    <td valign="top">
+    <td valign="middle">
       <a href="https://github.com/bunkhq/burrdisk"><strong>Burrdisk</strong></a><br>
-      See what's filling your disk. Dig through a sunburst, collect what you don't need and move it to the Trash.<br>
-      <sub>macOS (Apple Silicon) · Windows &nbsp;—&nbsp; <a href="https://github.com/bunkhq/burrdisk/releases/latest">Download</a> · <a href="https://bunkhq.github.io/burrdisk/">Website</a></sub>
+      See what's filling your disk. Dig through a sunburst, collect what you don't need, move it to the Trash.<br>
+      <sub>macOS · Windows &nbsp;·&nbsp; <a href="https://github.com/bunkhq/burrdisk/releases/latest">Download</a> · <a href="https://bunkhq.github.io/burrdisk/">Website</a></sub>
     </td>
   </tr>
   <tr>
-    <td width="88" align="center" valign="top">
-      <a href="https://github.com/bunkhq/Pinpin"><img src="https://github.com/bunkhq/Pinpin/raw/main/assets/icon.png" width="64" height="64" alt="Pinpin icon"></a>
+    <td width="96" align="center" valign="middle">
+      <a href="https://github.com/bunkhq/overtone"><img src="https://github.com/bunkhq/overtone/raw/main/apps/windows/Overtone/Assets/overtone-256.png" width="64" height="64" alt="Overtone"></a>
     </td>
-    <td valign="top">
+    <td valign="middle">
+      <a href="https://github.com/bunkhq/overtone"><strong>Overtone</strong></a><br>
+      A floating now-playing overlay. Colours from the album cover, synced lyrics, works with any player the OS can see.<br>
+      <sub>macOS 14+ · Windows 10+ &nbsp;·&nbsp; <a href="https://github.com/bunkhq/overtone/releases/latest">Download</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="96" align="center" valign="middle">
+      <a href="https://github.com/bunkhq/retype"><img src="https://github.com/bunkhq/retype/raw/main/assets/icon-256.png" width="64" height="64" alt="Retype"></a>
+    </td>
+    <td valign="middle">
+      <a href="https://github.com/bunkhq/retype"><strong>Retype</strong></a><br>
+      Drop a file, get the neighbouring format back. <code>.heic</code> to <code>.jpg</code>, <code>.mp4</code> to <code>.mov</code>, all on your machine.<br>
+      <sub>macOS · Windows &nbsp;·&nbsp; <a href="https://github.com/bunkhq/retype/releases/latest">Download</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="96" align="center" valign="middle">
+      <a href="https://github.com/bunkhq/Pinpin"><img src="https://github.com/bunkhq/Pinpin/raw/main/assets/icon.png" width="64" height="64" alt="Pinpin"></a>
+    </td>
+    <td valign="middle">
       <a href="https://github.com/bunkhq/Pinpin"><strong>Pinpin</strong></a><br>
-      Keep any window on top. Press ⌥Space to pin a window, press it again to unpin it.<br>
-      <sub>macOS 14+ &nbsp;—&nbsp; <a href="https://github.com/bunkhq/Pinpin/releases/latest">Download</a></sub>
+      Keep any window on top. Press <kbd>⌥</kbd> <kbd>Space</kbd> to pin, press it again to unpin.<br>
+      <sub>macOS 14+ &nbsp;·&nbsp; <a href="https://github.com/bunkhq/Pinpin/releases/latest">Download</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="96" align="center" valign="middle">
+      <a href="https://github.com/bunkhq/periodical"><img src="https://github.com/bunkhq/periodical/raw/main/assets/icon.svg" width="64" height="64" alt="Periodical"></a>
+    </td>
+    <td valign="middle">
+      <a href="https://github.com/bunkhq/periodical"><strong>Periodical</strong></a><br>
+      Your bell schedule in the menu bar. A coloured countdown to the end of the current block.<br>
+      <sub>macOS 14+ &nbsp;·&nbsp; <a href="https://github.com/bunkhq/periodical/releases/latest">Download</a></sub>
     </td>
   </tr>
 </table>
 
-## Contributing
+<br>
 
-Bug reports and feature requests go in each project's issues. To report a security problem, see our [security policy](https://github.com/bunkhq/.github/blob/main/SECURITY.md).
+<sub>Bugs and feature requests go in each project's issues. Security problems: see our <a href="https://github.com/bunkhq/.github/blob/main/SECURITY.md">security policy</a>.</sub>
