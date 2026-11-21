@@ -14,7 +14,7 @@ Less memory, smaller downloads, no extra accounts.
 <table>
   <tr>
     <td width="96" align="center" valign="middle">
-      <a href="https://github.com/bunkhq/burrdisk"><img src="https://github.com/bunkhq/burrdisk/raw/main/assets/icon/macos-256.png" width="64" height="64" alt="Burrdisk"></a>
+      <a href="https://github.com/bunkhq/burrdisk"><img src="https://github.com/bunkhq/.github/raw/main/profile/icons/burrdisk.png" width="64" height="64" alt="Burrdisk"></a>
     </td>
     <td valign="middle">
       <a href="https://github.com/bunkhq/burrdisk"><strong>Burrdisk</strong></a><br>
@@ -24,7 +24,7 @@ Less memory, smaller downloads, no extra accounts.
   </tr>
   <tr>
     <td width="96" align="center" valign="middle">
-      <a href="https://github.com/bunkhq/overtone"><img src="https://github.com/bunkhq/overtone/raw/main/apps/windows/Overtone/Assets/overtone-256.png" width="64" height="64" alt="Overtone"></a>
+      <a href="https://github.com/bunkhq/overtone"><img src="https://github.com/bunkhq/.github/raw/main/profile/icons/overtone.png" width="64" height="64" alt="Overtone"></a>
     </td>
     <td valign="middle">
       <a href="https://github.com/bunkhq/overtone"><strong>Overtone</strong></a><br>
@@ -34,7 +34,7 @@ Less memory, smaller downloads, no extra accounts.
   </tr>
   <tr>
     <td width="96" align="center" valign="middle">
-      <a href="https://github.com/bunkhq/retype"><img src="https://github.com/bunkhq/retype/raw/main/assets/icon-256.png" width="64" height="64" alt="Retype"></a>
+      <a href="https://github.com/bunkhq/retype"><img src="https://github.com/bunkhq/.github/raw/main/profile/icons/retype.png" width="64" height="64" alt="Retype"></a>
     </td>
     <td valign="middle">
       <a href="https://github.com/bunkhq/retype"><strong>Retype</strong></a><br>
@@ -44,7 +44,7 @@ Less memory, smaller downloads, no extra accounts.
   </tr>
   <tr>
     <td width="96" align="center" valign="middle">
-      <a href="https://github.com/bunkhq/Pinpin"><img src="https://github.com/bunkhq/Pinpin/raw/main/assets/icon.png" width="64" height="64" alt="Pinpin"></a>
+      <a href="https://github.com/bunkhq/Pinpin"><img src="https://github.com/bunkhq/.github/raw/main/profile/icons/pinpin.png" width="64" height="64" alt="Pinpin"></a>
     </td>
     <td valign="middle">
       <a href="https://github.com/bunkhq/Pinpin"><strong>Pinpin</strong></a><br>
@@ -54,7 +54,7 @@ Less memory, smaller downloads, no extra accounts.
   </tr>
   <tr>
     <td width="96" align="center" valign="middle">
-      <a href="https://github.com/bunkhq/periodical"><img src="https://github.com/bunkhq/periodical/raw/main/assets/icon.svg" width="64" height="64" alt="Periodical"></a>
+      <a href="https://github.com/bunkhq/periodical"><img src="https://github.com/bunkhq/.github/raw/main/profile/icons/periodical.png" width="64" height="64" alt="Periodical"></a>
     </td>
     <td valign="middle">
       <a href="https://github.com/bunkhq/periodical"><strong>Periodical</strong></a><br>
