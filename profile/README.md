@@ -1,13 +1,9 @@
-<div align="center">
-
-<img src="https://github.com/bunkhq/.github/raw/main/profile/bunk.svg" height="88" alt="BUNK">
-
-**Lightweight clients and utilities. That's it.**
-
-Small apps that do one job and stay out of the way.<br>
-Less memory, smaller downloads, no extra accounts.
-
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/bunkhq/.github/raw/main/profile/header-dark.svg">
+    <img src="https://github.com/bunkhq/.github/raw/main/profile/header-light.svg" width="560" alt="BUNK. Lightweight clients and utilities. That's it. Small apps that do one job and stay out of the way. Less memory, smaller downloads, no extra accounts.">
+  </picture>
+</p>
 
 <br>
 
