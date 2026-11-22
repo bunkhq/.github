@@ -1,6 +1,6 @@
 <div align="center">
 
-# BUNK
+<img src="https://github.com/bunkhq/.github/raw/main/profile/bunk.svg" height="88" alt="BUNK">
 
 **Lightweight clients and utilities. That's it.**
 
