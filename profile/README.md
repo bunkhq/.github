@@ -37,6 +37,12 @@
       <source media="(prefers-color-scheme: dark)" srcset="https://github.com/bunkhq/.github/raw/main/profile/rows/periodical-dark.svg">
       <img src="https://github.com/bunkhq/.github/raw/main/profile/rows/periodical-light.svg" width="560" alt="Periodical: your bell schedule in the menu bar. macOS.">
     </picture>
+  </a><br>
+  <a href="https://github.com/bunkhq/discribe-bot">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github.com/bunkhq/.github/raw/main/profile/rows/discribe-bot-dark.svg">
+      <img src="https://github.com/bunkhq/.github/raw/main/profile/rows/discribe-bot-light.svg" width="560" alt="Discribe Bot: live captions for Discord voice calls, transcribed on your own computer. macOS, Windows and Linux.">
+    </picture>
   </a>
 </p>
 
